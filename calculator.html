@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        *{
+            margin: 0%;
+            padding: 0%;
+        }
+        html,body{
+            height: 100%;
+            width: 100%;
+        }
+        main{
+            height: 100%;
+            width: 100%;
+            background-color: rgb(159, 226, 241)  rgb(69, 214, 240);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            
+            
+        }
+        #box{
+            height:72%;
+            width: 25%;
+            background-color: rgb(235, 9, 178);
+            border-radius: 10px ;
+            
+             box-shadow: 0 0 10px blueviolet, 0 0 20px rgb(240, 29, 209), 0 0 30px rgb(79, 40, 220);
+
+            
+            
+            
+            
+        }
+        #top{
+            height: 15%;
+            width:90%;
+            border-color:-5x -5px 23px rgb(218, 8, 8);
+            border:-5x -5x 23px blueviolet, -5px -5px 23px palevioletred;
+            background-color: rgb(246, 170, 240);
+            margin:10px 20px;
+            border-style: solid;
+    
+            border-radius: 10px;
+        }
+        #button{
+            height: 78%;
+            width:90%;
+            background-color: aliceblue;
+            margin: 40px 20px;
+            border-color:-5x -5px 23px rgb(218, 8, 8);
+            border:-5x -5x 23px blueviolet, -5px -5px 23px palevioletred;
+            background-color: rgb(246, 170, 240);
+            margin: 10px 20px;
+            border-style: solid;
+    
+            border-radius: 10px;
+
+
+        }
+        button{
+            height:60px;
+            width:60px;
+            border-color: black;
+            margin:10px;  
+            border-radius: 8px;
+            background-color: rgb(223, 194, 251);
+           
+            
+        }
+        button:hover{
+            
+            box-shadow: 5px;
+            box-shadow: 0 0 20px rgb(237, 3, 81) ;
+                }
+        input{
+            height: 100%;
+            width: 100%;
+            font-size: xx-large;
+            font-weight: bold;
+             background-color: rgb(246, 170, 240);
+        }
+        
+    </style>
+    
+    <title>My calculator</title>
+</head>
+<body>
+    <main>
+        <div id="box">
+            <diV id="top">
+                <input type="text" readonly>
+            </div>
+            
+            <div id="button">
+                <button onclick="currentDisplay='';document.querySelector('input').value=currentDisplay;"><h1>C</h1></button>
+                 <button onclick="currentDisplay=currentDisplay+ '1'; document.querySelector('input').value=currentDisplay;"><h1>1</h1></button>
+                  <button onclick="currentDisplay=currentDisplay+'2'; document.querySelector('input').value=currentDisplay;"><h1>2</h1></button>
+                   <button onclick="currentDisplay=currentDisplay+'+'; document.querySelector('input').value=currentDisplay;"><h1>+</h1></button>
+                    <button onclick="currentDisplay=currentDisplay+'3'; document.querySelector('input').value=currentDisplay;"><h1>3</h1></button>
+                     <button onclick="currentDisplay=currentDisplay+'4'; document.querySelector('input').value=currentDisplay;"><h1>4</h1></button>
+                      <button onclick="currentDisplay=currentDisplay+'5'; document.querySelector('input').value=currentDisplay;"><h1>5</h1></button>
+                       <button onclick="currentDisplay=currentDisplay+'-'; document.querySelector('input').value=currentDisplay;"><h1>-</h1></button>
+                        <button onclick="currentDisplay=currentDisplay+'6'; document.querySelector('input').value=currentDisplay;"><h1>6</h1></button>
+                         <button onclick="currentDisplay=currentDisplay+'7'; document.querySelector('input').value=currentDisplay;"><h1>7</h1></button>
+                         <button onclick="currentDisplay=currentDisplay+'8'; document.querySelector('input').value=currentDisplay;"><h1>8</h1></button>
+                         <button onclick="currentDisplay=currentDisplay+'/'; document.querySelector('input').value=currentDisplay;"><h1>/</h1></button>
+                         <button onclick="currentDisplay=currentDisplay+'9'; document.querySelector('input').value=currentDisplay;"><h1>9</h1></button>
+                         <button onclick="currentDisplay=currentDisplay+'0'; document.querySelector('input').value=currentDisplay;"><h1>0</h1></button>
+                         <button onclick="currentDisplay=currentDisplay+'.'; document.querySelector('input').value=currentDisplay;"><h1>.</h1></button>
+                         <button onclick="currentDisplay=currentDisplay+'*'; document.querySelector('input').value=currentDisplay;"><h1>*</h1></button>
+                         <button onclick=" let result=eval(currentDisplay);currentDisplay=result; document.querySelector('input').value=currentDisplay;"><h1>=</h1></button>
+            </div>
+            
+
+            
+        </div>
+
+    </main>
+    <script>
+        let currentDisplay=''
+        document.querySelector('input').value=currentDisplay;
+    </script>
+    
+</body>
+</html>
